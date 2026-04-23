@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(180deg, #050816, #0a1030);
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.game {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px 40px;
+}
+
+.moedas {
+  width: 100%;
+  max-width: 980px;
+  text-align: center;
+}
+
+.titulo-moedas {
+  font-size: 2.8rem;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.btn-click {
+  background: linear-gradient(180deg, #bcbcbc, #8f8f8f);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 18px 40px;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 28px;
+}
+
+.btn-click:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.powerUps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.upgrade {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background: #4b4b4b;
+  border-radius: 10px;
+  padding: 16px 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.upgrade button {
+  background: linear-gradient(180deg, #a80000, #6f0000);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 14px 24px;
+  min-width: 110px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.upgrade button:hover {
+  transform: scale(1.03);
+  filter: brightness(1.08);
+}
+
+.upgrade span {
+  font-size: 1.05rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* RENASCER */
+.btn-renascer {
+  border: none;
+  border-radius: 10px;
+  padding: 16px 18px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  background: linear-gradient(
+    90deg,
+    #6a00ff,
+    #ff00c8,
+    #ff2d2d,
+    #ff6a00,
+    #6a00ff
+  );
+  background-size: 300% 300%;
+  animation: rgbFlow 4s linear infinite;
+  box-shadow: 0 0 18px rgba(130, 80, 255, 0.35);
+  transition: 0.2s ease;
+}
+
+.btn-renascer:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 24px rgba(130, 80, 255, 0.5);
+}
+
+.renascer-titulo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.renascer-info {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+@keyframes rgbFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 700px) {
+  .powerUps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .upgrade-renascer {
+    min-height: 100%;
+  }
+}
